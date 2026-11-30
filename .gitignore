@@ -1,0 +1,10 @@
+/.DS_Store
+*.app/
+*.dSYM/
+/build/
+/vendor/
+/.env
+/.env.*
+/AGENTS.md
+/PROJECT_CONTEXT.md
+/docs/superpowers/
