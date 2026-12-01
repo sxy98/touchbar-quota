@@ -12,6 +12,7 @@ app="$PWD/Touch Bar 额度.app"
     Sources/main.m Sources/Quota.m Sources/QuotaClient.m Sources/TouchStrip.m \
     -o "$app/Contents/MacOS/TouchBarQuota"
 /bin/cp Sources/Info.plist "$app/Contents/Info.plist"
+/bin/cp Sources/AppIcon.icns "$app/Contents/Resources/AppIcon.icns"
 /usr/bin/ditto vendor/codexbar "$app/Contents/Resources/CodexBarCLI"
 /usr/bin/codesign --force --sign - "$app"
 /usr/bin/codesign --verify --deep --strict "$app"

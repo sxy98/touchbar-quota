@@ -8,6 +8,8 @@
     <string>Touch Bar 额度</string>
     <key>CFBundleIdentifier</key>
     <string>local.touchbar-quota</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>CFBundleExecutable</key>
     <string>TouchBarQuota</string>
     <key>CFBundlePackageType</key>
